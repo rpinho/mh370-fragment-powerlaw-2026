@@ -1,0 +1,59 @@
+{
+  "elapsed_sec": 40.64,
+  "counts": {
+    "planted_dive": 1200,
+    "planted_ditching": 1200,
+    "planted_breakup": 600,
+    "total_planted": 3000,
+    "null_neutral": 1000,
+    "null_extreme_selection": 1000,
+    "null_label_permutations": 1000,
+    "total_controls": 3000
+  },
+  "binary_dive_vs_ditching": {
+    "Model_A_CSN": {
+      "roc_auc": 0.956,
+      "accuracy": 0.8892,
+      "alpha_thresh": 1.482
+    },
+    "Model_B_Bayesian_Selection": {
+      "roc_auc": 0.9712,
+      "accuracy": 0.9125
+    },
+    "Model_C_Reference_Class": {
+      "roc_auc": 0.9654,
+      "accuracy": 0.9054
+    }
+  },
+  "three_way_accuracy": {
+    "Model_B": 0.6557,
+    "Model_C": 0.773
+  },
+  "bayes_factor_power_and_error": {
+    "power_strong_dive_BF_ge_1": 0.7483,
+    "power_strong_ditch_BF_le_m1": 0.7075,
+    "wrong_strong_dive_BF_le_m1": 0.0117,
+    "wrong_strong_ditch_BF_ge_1": 0.0217,
+    "median_log10_BF12_dive": 1.7695,
+    "median_log10_BF12_ditching": -1.9418,
+    "median_log10_BF12_breakup": -1.7096
+  },
+  "alpha_recovery": {
+    "Model_A_naive_rmse": 0.5697,
+    "Model_A_naive_bias": -0.3564,
+    "Model_B_corrected_rmse": 0.326,
+    "Model_B_corrected_bias": 0.0187
+  },
+  "null_controls": {
+    "neutral_null_FPR_strong_BF_ge_1": 0.3,
+    "neutral_null_FPR_subst_BF_ge_05": 0.617,
+    "neutral_null_mean_log10_BF12": 0.0424,
+    "neutral_null_sd_log10_BF12": 0.9744,
+    "confound_null_FPR_strong_BF_ge_1": 0.441,
+    "confound_null_sd_log10_BF12": 1.2231,
+    "neutral_null_Model_C_abs_log_odds_ge_23": 0.453,
+    "confound_null_Model_C_abs_log_odds_ge_23": 0.621,
+    "label_perm_auc_mean": 0.4998,
+    "label_perm_auc_sd": 0.0121
+  }
+}

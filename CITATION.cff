@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+title: "Selection-Corrected Fragment-Size Analysis of the Official MH370 Floating Debris Catalog"
+message: "If you use this code, data, or analysis, please cite it as below."
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/mh370-fragment-powerlaw-2026"
+version: "1.0.0"
+license: CC-BY-4.0
+date-released: "2026-12-13"
+abstract: >-
+  A pre-registered statistical and physical test of whether the official
+  27-item Malaysia Airlines Flight 370 (MH370) floating debris catalog
+  (Malaysian 2018 ICAO Annex 13 Safety Investigation Report, Table 2.6A,
+  Appendices 1.12A-1.12W) can discriminate high-speed ocean impact from
+  controlled ditching or in-flight breakup once buoyancy filtering,
+  perimeter waterlogging, ocean-drift survival, and beach-finder
+  minimum-size censoring are explicitly modeled. Primary-source material
+  audit confirms 26/27 composite honeycomb panels, 1/27 buoyant thermoplastic
+  trim, and 0/27 solid metal pieces. An exact mathematical non-identifiability
+  theorem shows (alpha, beta_drift) -> (alpha + delta, beta_drift + delta)
+  leaves the observation likelihood invariant to < 1e-11. Calibrated on a
+  6,000-catalog synthetic control swarm (3,000 planted + 3,000 null/confounding
+  controls), the unblinded verdict is INCONCLUSIVE / NON-DECISIVE: Tier 1
+  (N=18) Model B log10 BF_12 = -0.746 (within neutral-null 1-SD = 0.974),
+  Tier 2 (N=20) = -0.460, Tier 3 (N=27) flips sign to +0.121, Tier 1
+  equivalent-diameter L_eq = +0.275, and the 2D selection-bias surface sweeps
+  from -5.005 to +0.485, proving fragment-size power laws alone cannot
+  separate high-speed dive from controlled ditching. Audited by independent
+  blind CLEAN_ROOM refereeing (R1 VERDICT: ACCEPT). Directed by Ricardo Pinho;
+  analysis and independent blind CLEAN_ROOM refereeing performed by AI agents;
+  numbers reproduced from a fresh clone. Not externally peer-reviewed.
+keywords:
+  - MH370
+  - fragment size distribution
+  - power law
+  - Bayesian model comparison
+  - selection bias
+  - composite debris
+  - open science

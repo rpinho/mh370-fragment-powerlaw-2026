@@ -1,0 +1,28 @@
+item_id,part_name,official_status,tier,location,recovery_date,material,length_max_cm,width_cm,weight_kg,dim_source,appendix_ref
+1,Right Flaperon,Confirmed,1,"Saint-Denis, Reunion",2015-07-29,CFRP_honeycomb,231.5,160.0,37.0,verbatim_text,1.12A-2
+2,Right Wing No. 7 Flap Support Fairing (aft),Almost certain,1,"Daghatane Beach, Mozambique",2015-12-27,CFRP_honeycomb,90.0,57.0,,ruler_photo,1.12B
+3,Right Horizontal Stabiliser Panel Piece,Almost certain,1,"Vilankulo, Mozambique",2016-02-27,CFRP_honeycomb,100.0,57.0,,ruler_photo,1.12B
+4,Engine Nose Cowl (Rolls-Royce),Almost certain,1,"Mossel Bay, South Africa",2016-03-22,CFRP_honeycomb,70.0,70.0,,ruler_photo,1.12C
+5,Door R1 Stowage Closet Panel,Almost certain,1,"Rodrigues Island, Mauritius",2016-03-30,Nomex_honeycomb_laminate,60.0,45.0,,ruler_photo,1.12C
+6,Right Hand Engine Fan Cowling,Almost certain,1,"Chidenguele, Mozambique",2016-04-24,CFRP_honeycomb,137.2,,8.44,verbatim_text,1.12D
+7,Wing Body Fairing,Likely,2,"Anvil Bay, Mozambique",2016-04-30,CFRP_honeycomb,55.9,,0.31,verbatim_text,1.12E
+8,No. 1 Flap Support Fairing Tail Cone,Highly Likely,1,"Gris Gris Beach, Mauritius",2016-05-24,CFRP_honeycomb,55.0,40.0,1.21,in_situ_photo,1.12F
+9,Left Wing Trailing Edge Panel,Highly Likely,1,"Macenta Peninsula, Mozambique",2016-05-22,GFRP_honeycomb,63.5,50.8,2.18,ruler_photo,1.12G
+10,Left Outboard Aft Flap Section,Confirmed,1,"Ilot Bernache, Mauritius",2016-05-08,CFRP_honeycomb,39.0,25.0,,ruler_photo,1.12H
+11,Seat Back Trim Panel (IFE Monitor),Highly Likely,1,"Nosy Boraha, Madagascar",2016-06-06,Thermoplastic_trim,40.0,26.0,,in_situ_photo,1.12I
+12,Bottom Panel of Wing or Horizontal Stabilizer,Likely,2,"Nosy Boraha, Madagascar",2016-06-06,CFRP_honeycomb,58.4,25.4,,verbatim_text,1.12J
+13,Unidentified Part (Item 13),Not Identifiable,3,"Nosy Boraha, Madagascar",2016-06-06,CFRP_honeycomb,48.3,25.4,0.375,verbatim_text,1.12K
+14,Unidentified Part (Item 14),Not Identifiable,3,"Nosy Boraha, Madagascar",2016-06-06,Nonmetallic_honeycomb,50.8,,0.145,verbatim_text,1.12L
+15,Right Wing Trailing Edge Panel,Highly Likely,1,"Nosy Boraha, Madagascar",2016-06-06,GFRP_honeycomb,86.4,50.8,3.34,ruler_photo,1.12G
+16,Cabin Interior Panel,Almost certain,1,"Antsiraka Beach, Madagascar",2016-06-12,Nomex_honeycomb_vinyl,31.0,25.0,0.236,ruler_photo,1.12M
+17,Unidentified Part (Item 17),Not Identifiable,3,"Antsiraka Beach, Madagascar",2016-06-12,Nomex_honeycomb,29.0,22.0,0.215,ruler_photo,1.12M
+18,Right Forward Nose Landing Gear Door,Highly Likely,1,"Antsiraka Beach, Madagascar",2016-06-12,CFRP_honeycomb,91.4,30.5,3.34,verbatim_text,1.12N
+19,Right Outboard Flap (inboard section),Confirmed,1,"Pemba Island, Tanzania",2016-06-21,CFRP_honeycomb,220.0,110.0,,in_situ_photo,1.12O
+20,Right Aft Wing to Body Fairing,Highly Likely,1,"Kosi Bay Mouth, South Africa",2016-06-21,CFRP_honeycomb,50.8,30.5,0.315,verbatim_text,1.12P
+21,Unidentified Part (Item 21),Not Identifiable,3,"Northern KwaZulu-Natal, South Africa",2016-07-18,CFRP_honeycomb,53.3,,0.87,verbatim_text,1.12Q
+22,Right Vertical Stabilizer Panel,Almost certain,1,"Linga Linga Beach, Mozambique",2016-08-26,GFRP_Al_honeycomb,121.9,,4.77,verbatim_text,1.12R
+23,Unidentified Part (Item 23),Not Identifiable,3,"Nosy Boraha, Madagascar",2016-10-01,Nonmetallic_honeycomb,50.8,,0.545,verbatim_text,1.12S
+24,Unidentified Part (Item 24 larger),Not Identifiable,3,"Sainte Luce, Madagascar",2016-02-01,Fibreglass_honeycomb,39.0,25.0,,ruler_photo,1.12T
+25,Unidentified Part (Item 25),Not Identifiable,3,"Nosy Boraha, Madagascar",2016-07-01,CFRP_honeycomb,30.0,20.0,,in_situ_photo,1.12U
+26,Right Aileron (inboard section),Highly Likely,1,"Nautilus Bay, South Africa",2016-12-23,CFRP_honeycomb,65.0,45.0,,in_situ_photo,1.12V
+27,Right Wing No. 7 Flap Support Fairing (fwd),Highly Likely,1,"Mpame Beach, South Africa",2017-01-27,CFRP_honeycomb,145.0,50.0,,in_situ_photo,1.12W
