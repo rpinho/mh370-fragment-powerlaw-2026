@@ -5,7 +5,7 @@
 
 ## Publication & Provenance
 - **Repository:** https://github.com/rpinho/mh370-fragment-powerlaw-2026
-- **Zenodo DOI:** *(to be populated after Zenodo minting)*
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25164839 (Concept DOI: `10.5281/zenodo.25164838`; Record: https://zenodo.org/records/25164839)
 - **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)
 - **AI-Assistance Disclosure:** Directed by Ricardo Pinho; analysis and independent blind CLEAN_ROOM refereeing (R1) performed by AI agents; numbers reproduced from a fresh clone. Not externally peer-reviewed.
 - **Independent Blind Referee Verdict:** R1 `VERDICT: ACCEPT` (`8/8` pytest passed, primary-source MOT Table 2.6A & Appendix 1.12 audit, exact shift-invariance proof verified to `1.421e-14 < 1e-11`, quadrature & Monte Carlo convergence verified, fresh-clone reproducibility verified — see `REFEREE_R1.md`).

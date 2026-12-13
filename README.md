@@ -1,5 +1,7 @@
 # MH370 Floating Debris Fragment-Size Power-Law & Selection-Bias Analysis (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25164839.svg)](https://doi.org/10.5281/zenodo.25164839)
+
 > **Policy Notice:** This archival open-science repository is under a **social embargo** (no X/social media promotion or external outreach). See [`LAUNCH_FACTS.md`](LAUNCH_FACTS.md).
 
 A pre-registered statistical and physical test of whether the **Malaysia Airlines Flight 370 (MH370)** floating debris fragment-size distribution (27 official items from Table 2.6A of the July 2018 Malaysian ICAO Annex 13 *MH370 Safety Investigation Report*, Appendices 1.12A–1.12W) can discriminate between a **high-speed steep ocean impact ($H_1$)**, **controlled/low-angle water ditching ($H_2$)**, and **in-flight breakup at altitude ($H_3$)** once buoyancy/material filtering, perimeter waterlogging, ocean-drift survival, and beach-finder minimum-size censoring are explicitly modeled.
@@ -107,3 +109,20 @@ python -m src.control_swarm
 ## License
 
 Released under [CC-BY-4.0](LICENSE).
+
+---
+
+## Citation
+
+```bibtex
+@software{pinho_2026_mh370_fragment_powerlaw,
+  author       = {Pinho, Ricardo},
+  title        = {{Selection-Corrected Fragment-Size Analysis of the Official MH370 Floating Debris Catalog}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25164839},
+  url          = {https://doi.org/10.5281/zenodo.25164839}
+}
+```
